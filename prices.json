@@ -1,0 +1,20 @@
+{
+  "_说明": "官方价格，单位：美元 / 100 万 token。按模型名最长前缀匹配（如 claude-opus-5-5-thinking 会匹配 claude-opus-5-5）。cache_write 缺省按 input×1.25，cache_read 缺省按 input×0.1。价格会变，请以官网为准自行更新；表中没有的模型（如 GPT/Gemini/国产）请自己补上。",
+  "_来源": "Anthropic 官方价目（2026-11 缓存数据）",
+  "models": {
+    "claude-fable-5-2":  {"input": 8.0,  "output": 40.0, "cache_read": 0.20},
+    "claude-fable-5-1":  {"input": 10.0, "output": 50.0},
+    "claude-fable-5":    {"input": 10.0, "output": 50.0},
+    "claude-opus-5-5":   {"input": 4.0,  "output": 20.0, "cache_read": 0.20},
+    "claude-opus-5":     {"input": 5.0,  "output": 25.0},
+    "claude-opus-4-8":   {"input": 5.0,  "output": 25.0},
+    "claude-opus-4-7":   {"input": 5.0,  "output": 25.0},
+    "claude-opus-4-6":   {"input": 5.0,  "output": 25.0},
+    "claude-sonnet-5-5": {"input": 2.0,  "output": 10.0, "cache_read": 0.10},
+    "claude-sonnet-5":   {"input": 2.0,  "output": 10.0},
+    "claude-sonnet-4-6": {"input": 3.0,  "output": 15.0},
+    "claude-haiku-5-5":  {"input": 0.10, "output": 0.50},
+    "claude-haiku-4-5":  {"input": 1.0,  "output": 5.0},
+    "gpt-6.2-astra":     {"input": 8.0,  "output": 40.0, "cache_read": 0.40, "_备注": "≤272K 上下文档；来自第三方价格站，未经 OpenAI 官网核实"}
+  }
+}

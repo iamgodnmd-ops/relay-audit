@@ -1,0 +1,12 @@
+# 检测结果和原始证据：可能含站点地址、响应内容，默认不入库
+reports/
+*_evidence.jsonl
+
+# 个人发帖素材
+x-post/
+
+# 本地环境
+__pycache__/
+*.pyc
+.env
+.venv/
